@@ -1,0 +1,41 @@
+{
+  "lazada-supermarket": {
+    "marketplace": "lazada-supermarket",
+    "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+      "title": "Shop Supermarket online | Lazada.com.ph",
+      "flags": [
+        "grid_spinner_empty"
+      ],
+      "bodySnippet": "Tag shell loads (no /punish redirect); center loading spinner; 0 product -i links after 12s+ wait."
+    }
+  },
+  "lazada-tshirt": {
+    "marketplace": "lazada-tshirt",
+    "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish?x5secdata=xfjlgRLufUGSfsfPkKeaWZHEGTwP-51NDw_U7GkmzwTeRkxyGkLg7yJeUmQ1XEJrS8ePbWHvBz42bFwfH-tQcvgTUBmgJhezJWh1xg1LJT_8Nwx_GydG6f0wwiJil1u3bLGySzNFquaG5dpS5fyoYj7I3iJgCQmq91GfQBiiEBF2jZy4TMoC_wX5GSuMAUXget1eYVn6-BU3al5JV6HoklTtE7WbCqoD12WsfcgGjR1IcWkTZ1vmOAvXdQGF-EmCiy-1AkiwEkWhj-mqssP5zUaRPtG6drpa9dRSHVqC_Dni-yYfR2cAefjOw18LdRyc8eQTt4brKy_CtKyVSFOzsq9hVrlRzvwYZS_xY0NvlUDs8ZCn0LpSeak0Cev0kShBEEY9kK6QL8l_x3Wqi_UCDXP5iIe7aXPwOpnpU-eBcDbeR3bY7YQw7Sia9b_RXpIKi6OjzqexU2hwWPlivbJZU_ZpARZ3BLIlzW7Nq8F7yn6ZE6_ZfPJbVjUeaSf8u30G6v9snAPFdrpXJ6VMbBgOwtJ9MB-fnG7STSTnFMX_ES9NrHdr6hFRJDL00gZ9CP9MWppxLnwik4Cz2qfsDeGw2Zzz_PmTfDuGZ5s0ELmPGX0osvk0GrRME3v0btwfN_jYRDJM48WFqvt_9WxzrBwbKymA__bx__www.lazada.com.ph%2ftag%2ftshirt%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "allegro-tshirt": {
+    "marketplace": "allegro-tshirt",
+    "listingUrl": "https://allegro.pl/listing?string=tshirt",
+    "products": [],
+    "blockers": {
+      "url": "https://allegro.pl/listing?string=tshirt",
+      "title": "allegro.pl",
+      "flags": [
+        "bot_wall"
+      ],
+      "bodySnippet": "Zostałeś zablokowany — IP 52.0.132.35; ID 2b7ca119-f1b4-42c9-5187-30673556fcc3"
+    }
+  }
+}

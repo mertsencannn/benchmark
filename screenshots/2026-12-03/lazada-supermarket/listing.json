@@ -1,0 +1,13 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "products": [],
+  "blockers": {
+    "url": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "title": "Shop Supermarket online | Lazada.com.ph",
+    "flags": [
+      "grid_spinner_empty"
+    ],
+    "bodySnippet": "Tag shell loads (no /punish redirect); center loading spinner; 0 product -i links after 12s+ wait."
+  }
+}
