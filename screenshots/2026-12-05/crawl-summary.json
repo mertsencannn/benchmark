@@ -1,0 +1,37 @@
+{
+  "lazada-supermarket": {
+    "marketplace": "lazada-supermarket",
+    "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+      "title": "Shop Supermarket online | Lazada.com.ph",
+      "flags": [],
+      "bodySnippet": "FEEDBACK SAVE MORE ON APP SELL ON LAZADA CUSTOMER CARE TRACK MY ORDER LOGIN SIGNUP\n \nSEARCH\ntoothbrush colgate\nbaby wips 10pcs sale\nscreen protector iphone\ntiankeplus turbo fan\na200\n \nCategories\n LazMall \n Vouchers\nCustomer Care\nHelp Center\nHow to Buy\nShipping & Delivery\nInternational Product Policy\nHow to Return\nQuestion?\nContact Us\nLazada\nAbout Lazada\nAfﬁliate Program\nLAffiliate Academy\nCareers\nTerms & Conditions\nPrivacy Policy\nPress & Media\nIntellectual Property Protection\nAlways Better\nDownl"
+    }
+  },
+  "lazada-tshirt": {
+    "marketplace": "lazada-tshirt",
+    "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish?x5secdata=xfq4aNlDFN6t_6L2Ikjvacsh72Bw9Ng4FbzZMTrFMGLccRVo8Of9NWRPfZoN11r5xAYUuh3LRQMXp2Bf9t6wFDtwuKpN63dnqaZOzh9pC_UKnOvdNqk3-Q0gkdPB5DYt3sV5URwOneo_RbsFcDobWCkoFDeZTge5HDIJZ2UHAU6m5vg1b08cp99WU2p5Fq-Qag0StCXwuUXpaPCzVTSsngsi7Zf5tT_ggADw2E5UnfZHrdIHx1j9SzVqvahHaIR9K2vTuwZH_KOmIIfK4yz3Ogwk7lUDNMEh7qpe0khQW6xTV3zgaGes_FyRf1ACEPmNl8A66MOujn21n9BtHigwLEMDT8VXTKUBr9m6cZ0GZisrKVsygIYPFDUuvRoZ6z7cAzTzTK9lm6SDhhoXQPVcWBOO1Byvr9oRjBe6nYOHQ0GGslEJRy2YQYsACA0ibKYs63fKFsP__sUFrI4mnnC9UqtJ3U1KFgU7OmzNTmtySOLRONr49mE_LWQXRotjnt7RiSxTUr58CFLnP9tn-Dwj3n2skureOGKpaoeDRUyXaYh5yDLcIov20inCbqwK-icSb8jhTaxb472tDPi-Q2-P6BSfVOuAOoOyrFgAQvZXrAPQmJLUYDLJXkVxrJGXIAsy5spRalyQpYqryjqTtpSu6PEw__bx__www.lazada.com.ph%2ftag%2ftshirt%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "allegro-tshirt": {
+    "marketplace": "allegro-tshirt",
+    "listingUrl": "https://allegro.pl/listing?string=tshirt",
+    "products": [],
+    "blockers": {
+      "url": "https://allegro.pl/listing?string=tshirt",
+      "title": "allegro.pl",
+      "flags": [],
+      "bodySnippet": ""
+    }
+  }
+}
