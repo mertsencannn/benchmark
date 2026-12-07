@@ -1,0 +1,13 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "products": [],
+  "blockers": {
+    "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish?x5secdata=xfRpc5V6EyXRdONkfJuBL-WhcN5ODJ6BxeCZISQ8bwXlp4HjU6YL9068mQi5GDsyofwne3veQViq8uEY8h7icgbPbFKkro6xmvz8uqRGE1ME2L8_2wqB8sHgrGxta5DKOjfwYqeGvSvdGkZWdDdlDDyJ7ZFRZoLcYiTqjXyfcJoqfk_J40cS1GzbPQ_pmDB0kNa1vyrLRoQA9PV8rSKBh0FIGBkboG7aSSsBfXJRAfrEbtsdXFFt3626r3dqxMvnjepQW7Hv3JyNwgTeNWSxUtghV4geeHZgHPZDYVUhHzSEN8LHG03un9_AGMaw2YA1zuQzLQfpKtXBBkSbbUkOhxM722dPbTq5pnXNQC5657ms7QV12QzJ8kr4qvNw3XQ0OYsek6TGiLJ_S7eN-MI_HP3TrQ-FDEFSGVJxgsqQXPH-gS2mLfVyGD4wO8uq5THHgmQhI4OLl21qHQ12DnqNQreJBzl0A_Jv_oQlY9kb-WINAJbca55_owrql0vvnpEMZLmGfXvVlcqo_4xZieupornsud-Gdnfgze3Ul7EGYOYHisGXJHgdKVfxiRgEQMxRSCIk9IFker2sDWimXXT3bC_RgZ6OPnKsaZv0mrOpddON47fDTwmm-HVsABPp96G1rnRzO3WyGt-d1ENzL7YrgIfA__bx__www.lazada.com.ph%2ftag%2ftshirt%2f&x5step=1",
+    "title": "",
+    "flags": [
+      "captcha_or_punish"
+    ],
+    "bodySnippet": "Click to feedback >"
+  }
+}
