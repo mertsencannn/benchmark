@@ -1,0 +1,15 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": [
+      "bot_wall"
+    ],
+    "bodySnippet": "Zostałeś zablokowany. IP 54.197.166.9; ID 54318617-31d4-dab3-fdee-3a122bbd8b5d"
+  },
+  "headlessRetryError": "net::ERR_CONNECTION_CLOSED (retry script)",
+  "listingCapture": "playwright-mcp-extension after headless daily-crawl timeout"
+}
