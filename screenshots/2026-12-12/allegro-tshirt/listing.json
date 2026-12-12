@@ -1,0 +1,18 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": [
+      "bot_wall"
+    ],
+    "bodySnippet": "You have been blocked. IP 3.149.144.30. ID: a1baee27-ee06-2904-3c0f-9843969128bf",
+    "httpStatus": 403,
+    "requestId": "a1baee27-ee06-2904-3c0f-9843969128bf",
+    "egressIp": "3.149.144.30"
+  },
+  "fatalError": "TimeoutError: page.goto: Timeout 90000ms exceeded (headless). MCP listing screenshot saved.",
+  "captureTooling": "Playwright MCP"
+}
