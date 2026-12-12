@@ -1,0 +1,46 @@
+{
+  "lazada-supermarket": {
+    "marketplace": "lazada-supermarket",
+    "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/supermarket//_____tmd_____/punish?x5secdata=xfsP3SncGu8qes29p9jlWGinYIZJcIr6zv3TKyuQM_Bm6FDDTXb54_BDXQVh5ZeuYnoePtX1Hp26aX9N3aPKrwb88r4vB4z0TrxlISiAd2vDi9LjWFkv9K59-I5191kduJBVaS4ykoQao3y86_bFC13fksE2iQ6RKOhVjeAmZDdwmHP70EmEahzLGpR2rwYDfqA19ejxmi0KH9H8YZ0aOqGdQWth_0ns0BIBw48dp6ieNEJgKiLBk7jE7wJBjwS5BP-WxEXSv9Pe799Heh92pEfA36zwr9A1UPNcHpq8MGWmtP1ufaoy8MgFrHZasB0IyKfLPdBTqyTKii72snPU3cdnfKyaL-JboldK4s_HyMGizBGx8P8LIIoWcSIVWUw5wpwjRx88K8-wUBgXKKRmAntbgHgZtirM0HJ3oYSoSeliMQzLtv_-CvRNZzmngagQ2HfMahe2ELddV91iOIMdomakh7GNArkhgpqqjJ7BrQAAVYFrkMv8pK1ZrbhmebwCrtaRiTXdCRjOwtgYwuASMchSWO9MoIFHGi2B76z0FoWbqUHtoQ3obxcabSmIKvhIW9whskkaUaGmNnbkfAT5UAd4w42vmouN4DY8rtm55NPpSwihxjeT-e5Zvk4XIBY-CkOR-2HYyleQcSn_ScKvO1nw__bx__www.lazada.com.ph%2ftag%2fsupermarket%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "lazada-tshirt": {
+    "marketplace": "lazada-tshirt",
+    "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish?x5secdata=xfEh4_wuJbrK7ZXaIjeSLUlhNRrcMnxTZkaclDgzPnStzGHn7_PxzHuITWjLN5dr2Vee9G5raPu1XwqsB3tPnthCaOKYgm93TQ5g5YYPi7ggNjg5_Gdi5hokrDI3L_pfBvLbImzwAWL2ANZJwiVNdFl_7eUNyinjUBBciHHvG80vx7ihgB81Ulf0fs_pOtiDWq6wXJL7ggFc76ROhGtRo2M62-iHN11h6fvJf3AX9XJl1_a60T3Lgf4uwwjScAdkqx2O5Eoo1FJSwf_w_hMkrQsrr58L6WVtAEIO5GJNzEfawPmRiH-l3QrzAAy1cQQVLtd-S1MfYL2F1ZvRqSbQ0QoXZ9exRpus-A7WyZ0SQkhqeotfmKUu3VpkyuMzDiu5XTOEnGLb1HeHC6W-jYa5zTLRc-BxC6xIBadBnNS_yAO1uZn4Gx1WxaOQ7IaOpIhzktgNuUZbndiCfauwERbNNZ6ND5ryKC-4Ld-_7zTV4mrKvIjW8nbbKKOMCmlG2XSOMLiPYCgp_Nnco42BN0bYfPGitqwHHarISihGKUCxek-r2k0mTM_McO5ihhcmApZQ0rgwuJU5oeBynNweSvlrSQDg2mR3_L0lbgGMINv9SFwivDJc8f7ImVPzEQIivTWKdeCDEowUS_hX-ZMArFneIpIg__bx__www.lazada.com.ph%2ftag%2ftshirt%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "allegro-tshirt": {
+    "marketplace": "allegro-tshirt",
+    "listingUrl": "https://allegro.pl/listing?string=tshirt",
+    "products": [],
+    "blockers": {
+      "url": "https://allegro.pl/listing?string=tshirt",
+      "title": "allegro.pl",
+      "flags": [
+        "bot_wall"
+      ],
+      "bodySnippet": "You have been blocked. IP 3.149.144.30. ID: a1baee27-ee06-2904-3c0f-9843969128bf",
+      "httpStatus": 403,
+      "requestId": "a1baee27-ee06-2904-3c0f-9843969128bf",
+      "egressIp": "3.149.144.30"
+    },
+    "fatalError": "TimeoutError: page.goto: Timeout 90000ms exceeded (headless). MCP listing screenshot saved.",
+    "captureTooling": "Playwright MCP"
+  }
+}
