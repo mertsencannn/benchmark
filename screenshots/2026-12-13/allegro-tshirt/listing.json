@@ -1,0 +1,15 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": [
+      "bot_wall"
+    ],
+    "bodySnippet": "Zostałeś zablokowany. IP 3.20.101.183. ID: 34243a61-2fe4-21f8-bf0d-43f72474ebb4",
+    "egressIp": "3.20.101.183",
+    "requestId": "34243a61-2fe4-21f8-bf0d-43f72474ebb4"
+  }
+}
