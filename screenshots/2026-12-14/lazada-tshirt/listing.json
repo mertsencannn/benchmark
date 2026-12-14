@@ -1,0 +1,26 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "crawlNote": "Headless: /punish reCAPTCHA, 0 links. Playwright MCP: listing + 15 PDPs.",
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i3599108230.html", "title": "Guitar Apparel Men Premium Plain Color T-Shirt Cotton I-137S G-Shirt (Colored) | Lazada Philippines" },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i2726800047.html", "title": "HANES 3 pcs ComfortSoft Crew Neck White T-Shirt Lay Flat Collar (LFC) | Lazada Philippines" },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "title": "Guitar Apparel Men Premium Plain Color Skipper Cotton (White, Light Blue, Baby Pink, Canary Yellow, Black, Emerald Green, Red, Royal Blue) | Lazada Philippines" },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15682522290.html", "title": "adidas Lifestyle & Basketball Gilas Mens Fanwear Tee Men White KL9121 | Lazada Philippines" },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "title": "Guitar Apparel Men Premium Plain Color T-Shirt Cotton (White, Light Blue, Baby Pink, Canary Yellow, Black, Emerald Green, Red, Royal Blue) | Lazada Philippines" },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i4636570763.html", "title": "Herah Short Sleeve Seamless Tshirt for Women, Fitted Top, Body Hugging Tops, Tees, Plus Size, 2pcs | Lazada Philippines" },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i5025270772.html", "title": "New York USA Retro Graphic Crew Neck T-Shirt Unisex Casual Tee | Lazada Philippines" },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15723182894.html", "title": "Blue 2027 Happy New Year Full Sublimation 3D Print Polyester T-Shirt Round Neck Short Sleeve Holiday Party Tee Available in adult and kids sizes | Lazada Philippines" },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i5414637724.html", "title": "[BUY 1 TAKE 1] 2pcs Solid color Couple Print T-shirts Fashion minimalism Unisex T-shirts Simple ordinary tops | Lazada Philippines" },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "title": "[BUY1 TAKE1]Tshirt For Men Oversized Unisex Round Neck Printed T shirt | Lazada Philippines" },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15464988132.html", "title": "Text Silver Premium Quality Distro T-Shirt, Cotton Combed 30s Short Sleeve T-Shirt. | Lazada Philippines" },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i15681938932.html", "title": "[BUY 1 TAKE 1]Korean Style Oversized TShirt Headphone Graphic Print Unisex Casual Shirt | Lazada Philippines" },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i15591077593.html", "title": "PENGUIN Premium Quality Tshirt 100% Cotton, Perfect Fit, Unisex, Round Neck .C | Lazada Philippines" },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i5394879357.html", "title": "BRANDED OVERRUNS T-SHIRT ORIGINAL FOR MENS AND WOMENS MALL-PUL-OUT | Lazada Philippines" },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i15599328735.html", "title": "Fashion Causal Tshirts For Men High Quality Fabric Office Business T Shirt For Men Classic Daily Loose Short Sleeves Tops | Lazada Philippines" }
+  ],
+  "blockers": {
+    "headless": { "flags": ["captcha_or_punish"], "note": "redirected to /punish" },
+    "mcp": { "flags": ["slider_captcha"], "note": "intermittent slide-to-verify on listing and some PDPs; 15 PDP URLs still captured" }
+  }
+}

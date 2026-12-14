@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "lazada-supermarket": {
+    "pdpsCaptured": 15,
+    "headlessPdpCount": 0,
+    "mcpPdpCount": 15,
+    "listingAccessibleMcp": true,
+    "blockers": ["headless punish", "MCP slider/reCAPTCHA on some surfaces"]
+  },
+  "lazada-tshirt": {
+    "pdpsCaptured": 15,
+    "headlessPdpCount": 0,
+    "mcpPdpCount": 15,
+    "listingAccessibleMcp": true,
+    "blockers": ["headless punish/reCAPTCHA", "MCP slider on some PDPs"]
+  },
+  "allegro-tshirt": {
+    "pdpsCaptured": 0,
+    "blockers": ["bot_wall PL", "IP 3.137.14.67", "requestId 7e5c8d63-63a8-24e9-933d-5db2513df8f8"]
+  }
+}

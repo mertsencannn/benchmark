@@ -1,0 +1,26 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "crawlNote": "Headless: /punish minimal page, 0 links. Playwright MCP: 6467 results, 15 PDPs (one app redirect).",
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i1819985103.html", "title": "Mega Sardines in Tomato Sauce 155g By 50s | Lazada Philippines", "blockers": ["reCAPTCHA overlay on capture"] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i1148946639.html", "title": "MY San Happy Time Assortment Biscuits 1.5kg X 2 | Lazada Philippines" },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i889966367.html", "title": "Birch Tree Fortified Powdered Milk Lakas Depensa Plus 2kg + FREE 300g | Lazada Philippines" },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15407546853.html", "title": "PDP web redirect app", "finalUrl": "https://pages.lazada.com.ph/wow/gcp/route/lazada/ph/upr_1000345_lazada/channel/ph/upr-router/render?hybrid=1&data_prefetch=true&prefetch_replace=1&at_iframe=1&wh_pid=/lazada/channel/ph/interactions/pdp-web-redirect-app" },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i1819969238.html", "title": "Mega Sardines in Tomato Sauce w/ Chili 155g By 50s | Lazada Philippines" },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i1167454997.html", "title": "MY San Happy Time Assortment Biscuits 1.5kg | Lazada Philippines" },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i15423930904.html", "title": "CompactSteel store 500KG Heavy Duty Metal Rack 3/4/5 Tier Boltless Angle Steel Shelf | Lazada Philippines" },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15453721240.html", "title": "LIUJIR Large Capacity Mini Keychain Tote Bag Reusable Lightweight Expandable | Lazada Philippines" },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i5191065461.html", "title": "5 Layers Supermarket Snack Rack Metal Shelves Display Stand Rack | Lazada Philippines" },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i5146170133.html", "title": "【All Metal】3/4/5 Layers Metal Rack Organizer Heavy Duty Bearing 450KG | Lazada Philippines" },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i5352344822.html", "title": "Bluey - Supermarket Playset | Lazada Philippines" },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i5334086001.html", "title": "3/4/5 layer Shelves Storage Rack Multi-Purpose Storage Rack with Hook | Lazada Philippines" },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i3351749822.html", "title": "304 Stainless Steel Kitchen Storage Cabinet with Wheels | Lazada Philippines" },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i15432818397.html", "title": "CompactSteel store Stainless Steel Kitchen Storage Cabinet | Lazada Philippines" },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i15673259258.html", "title": "Folding Portable Thick Large Shopping Bag | Lazada Philippines" }
+  ],
+  "blockers": {
+    "headless": { "flags": ["captcha_or_punish"], "note": "empty punish shell" },
+    "mcp": { "flags": ["slider_captcha", "reCAPTCHA on some PDP loads"], "note": "listing grid visible behind slider modal" }
+  }
+}
