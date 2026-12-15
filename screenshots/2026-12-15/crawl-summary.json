@@ -1,0 +1,17 @@
+{
+  "lazada-supermarket": {
+    "marketplace": "lazada-supermarket",
+    "pdpCount": 0,
+    "blockers": ["captcha_or_punish", "slider_captcha"]
+  },
+  "lazada-tshirt": {
+    "marketplace": "lazada-tshirt",
+    "pdpCount": 15,
+    "blockers": ["slider_captcha"]
+  },
+  "allegro-tshirt": {
+    "marketplace": "allegro-tshirt",
+    "pdpCount": 0,
+    "blockers": ["bot_wall"]
+  }
+}

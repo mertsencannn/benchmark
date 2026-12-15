@@ -1,0 +1,28 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i2242722176.html", "title": "" },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i3599108230.html", "title": "" },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i1006096775.html", "title": "" },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "title": "" },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i2290839929.html", "title": "" },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i2726800047.html", "title": "" },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "title": "" },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15682522290.html", "title": "" },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i4636570763.html", "title": "" },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i4775843898.html", "title": "" },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i5414637724.html", "title": "" },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i3138100865.html", "title": "" },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i4303241064.html", "title": "" },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "title": "" },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i3821717340.html", "title": "" }
+  ],
+  "blockers": {
+    "url": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "flags": ["slider_captcha"],
+    "bodySnippet": "Please slide to verify — slider overlay on tag listing (see listing.png)"
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-15T14:07:00.000Z"
+}
