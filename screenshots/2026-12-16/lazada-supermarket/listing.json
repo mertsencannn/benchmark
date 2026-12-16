@@ -1,0 +1,28 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i15460565024.html", "blockers": [] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i15407546853.html", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i889966367.html", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i767594976.html", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i15453721240.html", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i5191065461.html", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i5352344822.html", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15617651796.html", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i15423930904.html", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i3586630335.html", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i5334086001.html", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i4907517663.html", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5258029963.html", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i15681790796.html", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i4657150316.html", "blockers": [] }
+  ],
+  "blockers": {
+    "url": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "flags": [],
+    "bodySnippet": "Recovery vs 2026-12-15: full product grid on tag listing; 15 links collected (MCP)."
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-16T14:15:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "flags": ["bot_wall", "http_403"],
+    "bodySnippet": "You have been blocked — Allegro WAF; Request/ID 3d8a47bd-f763-5d2b-6f60-9bf76691f212 (see listing.png). 0 /oferta/ links."
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-16T14:16:00.000Z"
+}

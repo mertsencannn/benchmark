@@ -1,0 +1,28 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i2242722176.html", "title": "", "blockers": [] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i3599108230.html", "title": "", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "title": "", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i1006096775.html", "title": "", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i2290839929.html", "title": "", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i2726800047.html", "title": "", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "title": "", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15682522290.html", "title": "", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i4636570763.html", "title": "", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i4775843898.html", "title": "", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15723182894.html", "title": "", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i5025270772.html", "title": "", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i4127693819.html", "title": "", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i4303241064.html", "title": "", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "title": "", "blockers": [] }
+  ],
+  "blockers": {
+    "url": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "flags": [],
+    "bodySnippet": "Tag listing loaded with product grid; no slider/recaptcha text in MCP session (2026-12-16)."
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-16T14:12:00.000Z"
+}
