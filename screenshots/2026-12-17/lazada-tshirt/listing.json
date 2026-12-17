@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "listingBlockers": ["slider_captcha"],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i3599108230.html", "title": "Guitar Apparel Men Premium Plain Color T-Shirt Cotton I-137S G-Shirt (Colored)", "blockers": ["slider_captcha"] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i2242722176.html", "title": "3 pcs Hanes Round Neck White T-Shirt 100% Cotton (OLD)", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "title": "Guitar Apparel Men Premium Plain Color Skipper Cotton", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i1006096775.html", "title": "HANES 3 pcs Crew Neck White T-Shirt", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i2290839929.html", "title": "Hanes Classic V-Neck White 100% Cotton (3 Pcs Pack) (V-W)", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i2726800047.html", "title": "HANES 3 pcs ComfortSoft Crew Neck White T-Shirt", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "title": "Guitar Apparel Men Premium Plain Color T-Shirt Cotton", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15682522290.html", "title": "adidas Lifestyle & Basketball Gilas Mens Fanwear Tee", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i4636570763.html", "title": "Herah Short Sleeve Seamless Tshirt for Women", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i4775843898.html", "title": "adidas Lifestyle Essentials Small Logo Single Jersey Tee", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15723182894.html", "title": "Blue 2027 Happy New Year Full Sublimation 3D Print Polyester T-Shirt", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "title": "[BUY1 TAKE1]Tshirt For Men Oversized Unisex", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5025270772.html", "title": "New York USA Retro Graphic Crew Neck T-Shirt", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i4127693819.html", "title": "Overrun Men's Tshirt Premium Quality 100% Cotton", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i5307526824.html", "title": "NEW 2027 HAPPY NEW YEAR TSHIRT UNISEX COTTON", "blockers": ["captcha_or_punish"] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-17T14:05:00.000Z"
+}

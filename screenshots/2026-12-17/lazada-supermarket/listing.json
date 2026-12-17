@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "listingBlockers": ["slider_captcha"],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i15734818390.html", "title": "PDP web redirect app", "blockers": ["pdp_web_redirect", "slider_captcha"] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i5298126927.html", "title": "[BUNDLE OF 4] Presto Creams Peanut Butter (30g x 10)", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i5146196018.html", "title": "MICHAELA Two-Tone Card Wallet with Keychain", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15407546853.html", "title": "PDP web redirect app", "blockers": ["pdp_web_redirect", "slider_captcha"] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i990550843.html", "title": "Argentina Corned Beef - Pack of 3", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i3833946769.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i4842639617.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i889966367.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i767594976.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i15459368081.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i722160851.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i228482969.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5261969674.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i5260764843.html", "title": "", "blockers": ["captcha_or_punish"] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i15453721240.html", "title": "", "blockers": ["captcha_or_punish"] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-17T14:05:00.000Z"
+}
