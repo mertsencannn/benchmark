@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "lazada-supermarket": {
+    "pdpCount": 15,
+    "listingBlockers": ["slider_captcha"],
+    "note": "Tag listing slider over full product grid (recovery vs 12-17 empty grid); 14/15 PDPs with product chrome; pdp-08 web-redirect interstitial"
+  },
+  "lazada-tshirt": {
+    "pdpCount": 15,
+    "listingBlockers": ["slider_captcha"],
+    "note": "Listing slider with grid visible; pdp-01 slider overlay, pdp-15 reCAPTCHA; slots 2-14 largely clear"
+  },
+  "allegro-tshirt": {
+    "pdpCount": 0,
+    "listingBlockers": ["bot_wall", "http_403", "slider_captcha"],
+    "requestId": "5f3cff9a-c2e9-b9a7-bfa9-acccb91714c3"
+  },
+  "capturedVia": "playwright-mcp",
+  "headlessScriptNote": "CRAWL_DATE=2026-12-18 scripts/daily-crawl.mjs ran but collected 0 links (DC headless); MCP used for evidence"
+}
