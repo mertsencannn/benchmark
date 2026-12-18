@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/mertsencannn/benchmark#readme",
   "dependencies": {
-    "playwright": "^1.65.0"
+    "playwright": "^1.66.1"
   }
 }
