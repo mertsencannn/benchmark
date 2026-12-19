@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "listingBlockers": ["slider_captcha"],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i767594976.html", "title": "Century Tuna Flakes in Oil - Protein, Omega 3 DHA, No Preservatives 180g - Pack of 3", "blockers": [] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i4648372496.html", "title": "Member's Value Fruit Cocktail 820g", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i2335409280.html", "title": "Sunshine Crunchy Green Peas (10g x 20)", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15453721240.html", "title": "LIUJIR Large Capacity Mini Keychain Tote Bag Reusable Lightweight Expandable Reusable Bag Beach Eco-Friendly Foldable Shopping Bag Supermarket", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i15501368079.html", "title": "Mini Realistic Supermarket DIY Toys", "blockers": ["captcha_or_punish"] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i5014355485.html", "title": "Supermarket Cash Register Toy with Scanner Kids Pretend Play Store Checkout Counter Toy for Kid Children Gifts Interactive Game", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i2720397407.html", "title": "C FAMILY FOOD BUNDLE GROCERY", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i3586630335.html", "title": "Kids Supermarket Shopping Groceries Cart Trolley Toys Basket Simulation Vegetables Food Pretend Play Shopping Carts Toys Shopping cart for kids", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i1793716670.html", "title": "Maltesers Fun Size 144g", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i15523433332.html", "title": "EXPOSE Cash Register Combo Set With Cash Drawer Receipt Printer Barcode Scanner For Supermarket Retail Store Checkout Counter Use", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15543469299.html", "title": "Hearty Refined White Sugar 2KG", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i5378133800.html", "title": "Role Play Kids Supermarket Cash Register Toy", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5219880590.html", "title": "Aoduoyaya Children Simulation Supermarket Cash Register Toy Light Sound Pretend Cashier Toy Educational Toys", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i5141453494.html", "title": "Milo 24g x 12", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i15496440673.html", "title": "Today's Mixed Fruits 432g", "blockers": [] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-19T14:10:00.000Z"
+}

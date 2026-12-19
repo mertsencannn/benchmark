@@ -1,0 +1,12 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "listingBlockers": ["bot_wall", "http_403", "captcha_delivery_interstitial"],
+  "products": [],
+  "blockers": {
+    "copy": "geo.captcha-delivery.com interstitial iframe (403 shell)",
+    "initialCid": "AHrlqAAAAAMAl42Ktf0Ws_kAAyncXw=="
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-19T14:13:00.000Z"
+}

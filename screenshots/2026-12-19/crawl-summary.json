@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Europe/Istanbul",
+  "pdps": {
+    "lazada-supermarket": 15,
+    "lazada-tshirt": 15,
+    "allegro-tshirt": 0
+  },
+  "clearPdpChrome": {
+    "lazada-supermarket": 14,
+    "lazada-tshirt": 4,
+    "allegro-tshirt": 0
+  },
+  "capturedVia": "playwright-mcp",
+  "headlessScriptNote": "scripts/daily-crawl.mjs not run; MCP extension session used"
+}
