@@ -1,0 +1,12 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "listingBlockers": ["bot_wall", "http_403"],
+  "products": [],
+  "blockers": {
+    "copy": "HTTP 403; empty body in automation (connection closed / challenge page)",
+    "notes": "MCP navigate also hit ERR_CONNECTION_CLOSED on retry; listing.png ~46KB"
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-20T14:10:00.000Z"
+}
