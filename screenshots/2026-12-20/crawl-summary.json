@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-20",
+  "lazada-supermarket": { "pdps": 15, "clearChrome": 15, "listingBlockers": [] },
+  "lazada-tshirt": { "pdps": 15, "clearChrome": 4, "listingBlockers": [], "punishSlots": [1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 15] },
+  "allegro-tshirt": { "pdps": 0, "listingBlockers": ["http_403", "bot_wall"] }
+}

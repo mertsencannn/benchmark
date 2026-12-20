@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "listingBlockers": [],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i3599108230.html", "blockers": ["captcha_or_punish"] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "blockers": ["captcha_or_punish"] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "blockers": ["captcha_or_punish"] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i4775843898.html", "blockers": ["captcha_or_punish"] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i5022253871.html", "blockers": ["captcha_or_punish"] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i15681938932.html", "title": "[BUY 1 TAKE 1] Korean Style Oversized TShirt", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i15695637575.html", "title": "Pagod sa Trabaho graphic tee", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15619128073.html", "title": "Pantone Aqua Splash FAMILY T-Shirt 2027", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i5414637724.html", "title": "[BUY 1 TAKE 1] Couple Print T-shirts", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i15699997408.html", "blockers": ["captcha_or_punish"] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "blockers": ["captcha_or_punish"] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i15492244880.html", "blockers": ["captcha_or_punish"] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i15681333548.html", "blockers": ["captcha_or_punish"] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i15697000185.html", "blockers": ["captcha_or_punish"] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i5169239108.html", "blockers": ["captcha_or_punish"] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-20T14:10:00.000Z"
+}

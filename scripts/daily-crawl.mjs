@@ -23,7 +23,7 @@ const SOURCES = [
           for (const a of as) {
             let href = a.href;
             if (!href || seen.has(href)) continue;
-            if (!/\/products\//.test(href) && !/-i\d+/.test(href)) continue;
+            if (!/\/products\//.test(href) || !/pdp-i\d+/.test(href)) continue;
             seen.add(href);
             const title =
               a.getAttribute('title') ||
@@ -52,7 +52,7 @@ const SOURCES = [
           for (const a of as) {
             let href = a.href;
             if (!href || seen.has(href)) continue;
-            if (!/\/products\//.test(href) && !/-i\d+/.test(href)) continue;
+            if (!/\/products\//.test(href) || !/pdp-i\d+/.test(href)) continue;
             seen.add(href);
             const title =
               a.getAttribute('title') ||
@@ -126,7 +126,12 @@ async function crawlSource(browser, source) {
 
   try {
     await page.goto(source.listingUrl, { waitUntil: 'domcontentloaded', timeout: 90000 });
-    await page.waitForTimeout(3000);
+    await page.waitForLoadState('networkidle', { timeout: 45000 }).catch(() => {});
+    await page.waitForTimeout(5000);
+    for (let s = 0; s < 4; s++) {
+      await page.mouse.wheel(0, 1000);
+      await page.waitForTimeout(1200);
+    }
     meta.blockers = await detectBlockers(page);
     await page.screenshot({
       path: path.join(dir, 'listing.png'),
