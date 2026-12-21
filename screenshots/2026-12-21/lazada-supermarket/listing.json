@@ -1,0 +1,9 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "listingBlockers": ["slider_captcha", "empty_grid"],
+  "products": [],
+  "productLinkCount": 0,
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-21T14:05:00.000Z"
+}

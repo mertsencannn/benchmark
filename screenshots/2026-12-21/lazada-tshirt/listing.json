@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "listingBlockers": [],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i333520693.html", "title": "Guitar Apparel Men Premium Plain Color Skipper Cotton", "blockers": ["transient_modal"] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i333438221.html", "title": "Guitar Apparel Men Premium Plain Color T-Shirt Cotton", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i4775843898.html", "title": "adidas Lifestyle Essentials Small Logo Single Jersey Tee Men Blue", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15727608137.html", "title": "[Multicolor] Stretchy Short-Sleeve Top for Women - Japanese Style Simple Printed Slim T-Shirt", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i15602235702.html", "title": "YALEX HELLO 2027 HAPPY NEW YEAR 03 Aesthetic Statement Tshirt", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i15681938932.html", "title": "[BUY 1 TAKE 1]Korean Style Oversized TShirt Headphone Graphic Print", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i15492244880.html", "title": "New Men Premium Cotton T-Shirt with Graphic Print Pretty Eyes Never Lie", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i4303241064.html", "title": "BÉNCH Men's T'shirt BRANDED/PREMIUM QUALITY (EMBROIDERY )", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i15695637575.html", "title": "[BUY 1 TAKE 1]Pagod sa Trabaho Wala pang ka Esmiringhoy T-shirt for Men", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i5025270772.html", "title": "New York USA Retro Graphic Crew Neck T-Shirt Unisex Casual Tee", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15699997408.html", "title": "2027 Lucky Blue Shirt | Lucky & Blessed T-Shirt | Couple & Family Matching Outfit", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i15697000185.html", "title": "Letter Print T-shirt American Retro Fit and Short Sleeve for Women", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5276782158.html", "title": "[BUY1 TAKE1]Tshirt For Men Oversized Unisex Round Neck Printed T shirt", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i15723182894.html", "title": "Blue 2027 Happy New Year Full Sublimation 3D Print Polyester T-Shirt", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i5414637724.html", "title": "[BUY 1 TAKE 1] 2pcs Solid color Couple Print T-shirts", "blockers": ["slider_captcha"] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-21T14:07:00.000Z"
+}

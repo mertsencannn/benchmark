@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "lazada-supermarket": {
+    "pdpCount": 0,
+    "listingBlockers": ["slider_captcha", "empty_grid"]
+  },
+  "lazada-tshirt": {
+    "pdpCount": 15,
+    "clearChromeApprox": 13,
+    "listingBlockers": []
+  },
+  "allegro-tshirt": {
+    "pdpCount": 0,
+    "listingBlockers": ["bot_wall", "slider_captcha"]
+  }
+}
