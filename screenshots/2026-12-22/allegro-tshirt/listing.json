@@ -1,0 +1,10 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "listingBlockers": ["http_403", "bot_wall", "slider_captcha"],
+  "products": [],
+  "linkCount": 0,
+  "sessionId": "8e2a85b3-8dae-0fd1-ca20-4dbace7d9917",
+  "capturedVia": "playwright-mcp",
+  "note": "English slide-right human verification; no /oferta/ links"
+}
