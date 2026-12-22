@@ -1,0 +1,9 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "listingBlockers": ["slider_captcha", "empty_grid"],
+  "products": [],
+  "linkCount": 0,
+  "capturedVia": "playwright-mcp-then-headless-listing",
+  "note": "MCP punish reCAPTCHA; headless tag page loads chrome but slider modal blocks grid — only 1 non-product -i link after 30s scroll/wait"
+}
