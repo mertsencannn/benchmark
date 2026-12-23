@@ -1,0 +1,13 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "listingBlockers": ["captcha_or_punish", "recaptcha_modal"],
+  "products": [],
+  "blockers": {
+    "finalUrl": "https://www.lazada.com.ph//tag/supermarket//_____tmd_____/punish",
+    "presentation": "We need to check if you are a robot. (reCAPTCHA enterprise iframe)",
+    "uuid": "d04dee7d169d911f66bf395ddb5af29e"
+  },
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-23T14:05:00.000Z"
+}
