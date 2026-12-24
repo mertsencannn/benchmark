@@ -1,0 +1,25 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-24T14:08:00.000Z",
+  "listingBlockers": ["recaptcha_iframe", "slider_iframe"],
+  "headlessBlockers": ["punish_redirect"],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i767594976.html", "title": "" },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i15501368079.html", "title": "" },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i4814898232.html", "title": "" },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i3586630335.html", "title": "" },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i15773118806.html", "title": "" },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i4277122879.html", "title": "" },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i5354503636.html", "title": "" },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i15771809817.html", "title": "" },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i5370476927.html", "title": "" },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i5010238964.html", "title": "" },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i4745851418.html", "title": "" },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i15523433332.html", "title": "" },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i5014355485.html", "title": "" },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i5219880590.html", "title": "" },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i4629593677.html", "title": "" }
+  ]
+}

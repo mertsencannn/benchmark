@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24",
+  "lazada-supermarket": {
+    "pdpsCaptured": 15,
+    "capturedVia": "playwright-mcp",
+    "headless": "punish_redirect",
+    "listingBlockers": ["recaptcha_iframe", "slider_iframe"]
+  },
+  "lazada-tshirt": {
+    "pdpsCaptured": 15,
+    "capturedVia": "playwright-mcp",
+    "headless": "punish_redirect",
+    "listingBlockers": ["recaptcha_iframe", "slider_iframe"]
+  },
+  "allegro-tshirt": {
+    "pdpsCaptured": 0,
+    "capturedVia": "playwright-mcp",
+    "headless": "ERR_CONNECTION_CLOSED",
+    "wafId": "e7d5bf0d-960b-7eef-8478-f1ced1dffd93"
+  }
+}

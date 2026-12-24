@@ -1,0 +1,15 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-24T14:07:00.000Z",
+  "listingBlockers": ["bot_wall", "slider_captcha"],
+  "products": [],
+  "blockers": {
+    "httpStatus": 403,
+    "presentation": "Confirm you are a human. / Slide right to secure your access",
+    "wafId": "e7d5bf0d-960b-7eef-8478-f1ced1dffd93",
+    "captchaHost": "geo.captcha-delivery.com"
+  },
+  "headlessNote": "headless goto failed net::ERR_CONNECTION_CLOSED on this run"
+}
