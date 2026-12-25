@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "lazada-supermarket": {
+    "pdpCount": 15,
+    "listingBlockers": [],
+    "headlessNote": "VM headless re-captured punish-only listing (~30 KB) before MCP listing restore"
+  },
+  "lazada-tshirt": {
+    "pdpCount": 15,
+    "listingBlockers": [],
+    "headlessNote": "Headless listing punish-only; PDPs via MCP"
+  },
+  "allegro-tshirt": {
+    "pdpCount": 0,
+    "listingBlockers": ["bot_wall", "slider_captcha"],
+    "wafId": "aa8642e0-8aff-9aab-f978-acc9e5922b2f"
+  }
+}

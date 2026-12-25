@@ -1,0 +1,24 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "listingBlockers": [],
+  "products": [
+    { "index": 1, "url": "https://www.lazada.com.ph/products/pdp-i15501368079.html", "title": "", "blockers": [] },
+    { "index": 2, "url": "https://www.lazada.com.ph/products/pdp-i4814898232.html", "title": "", "blockers": [] },
+    { "index": 3, "url": "https://www.lazada.com.ph/products/pdp-i3586630335.html", "title": "", "blockers": [] },
+    { "index": 4, "url": "https://www.lazada.com.ph/products/pdp-i15771809817.html", "title": "", "blockers": [] },
+    { "index": 5, "url": "https://www.lazada.com.ph/products/pdp-i15773118806.html", "title": "", "blockers": [] },
+    { "index": 6, "url": "https://www.lazada.com.ph/products/pdp-i5219880590.html", "title": "", "blockers": [] },
+    { "index": 7, "url": "https://www.lazada.com.ph/products/pdp-i5014355485.html", "title": "", "blockers": [] },
+    { "index": 8, "url": "https://www.lazada.com.ph/products/pdp-i5354503636.html", "title": "", "blockers": [] },
+    { "index": 9, "url": "https://www.lazada.com.ph/products/pdp-i4745851418.html", "title": "", "blockers": [] },
+    { "index": 10, "url": "https://www.lazada.com.ph/products/pdp-i2720397407.html", "title": "", "blockers": [] },
+    { "index": 11, "url": "https://www.lazada.com.ph/products/pdp-i15501119329.html", "title": "", "blockers": [] },
+    { "index": 12, "url": "https://www.lazada.com.ph/products/pdp-i4629593677.html", "title": "", "blockers": [] },
+    { "index": 13, "url": "https://www.lazada.com.ph/products/pdp-i4943151368.html", "title": "", "blockers": [] },
+    { "index": 14, "url": "https://www.lazada.com.ph/products/pdp-i15625487587.html", "title": "", "blockers": [] },
+    { "index": 15, "url": "https://www.lazada.com.ph/products/pdp-i15501298007.html", "title": "", "blockers": [] }
+  ],
+  "capturedVia": "playwright-mcp",
+  "capturedAt": "2026-12-25T14:10:00.000Z"
+}
