@@ -1,0 +1,16 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": [
+      "bot_wall",
+      "slider_captcha"
+    ],
+    "bodySnippet": "Confirm you are a human. Slide right to secure your access",
+    "wafId": "ce530f6d-cbb2-555f-6e77-13fcd6400c0f",
+    "httpStatus": 403
+  }
+}
