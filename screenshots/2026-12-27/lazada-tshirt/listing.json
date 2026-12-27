@@ -1,0 +1,13 @@
+{
+  "marketplace": "lazada-tshirt",
+  "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+  "products": [],
+  "blockers": {
+    "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish",
+    "flags": ["captcha_or_punish"],
+    "presentation": "We need to check if you are a robot. / reCAPTCHA enterprise",
+    "uuid": "fef8d382a7ae03028bb0901e5bd2eae8"
+  },
+  "capturedVia": "playwright-headless + playwright-mcp",
+  "capturedAt": "2026-12-27T14:01:00.000Z"
+}

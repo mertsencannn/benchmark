@@ -1,0 +1,20 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "listingBlockers": ["bot_wall", "slider_captcha"],
+  "products": [],
+  "blockers": {
+    "httpStatus": 403,
+    "presentation": "Confirm you are a human. / Slide right to secure your access",
+    "wafId": "70801ef7-daf7-8570-823e-fde7605f9d0a",
+    "captchaHost": "geo.captcha-delivery.com"
+  },
+  "headless": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": ["bot_wall"],
+    "bodySnippet": ""
+  },
+  "capturedVia": "playwright-headless + playwright-mcp",
+  "capturedAt": "2026-12-27T14:01:00.000Z"
+}

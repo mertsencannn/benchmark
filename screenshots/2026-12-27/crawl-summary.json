@@ -1,0 +1,39 @@
+{
+  "lazada-supermarket": {
+    "marketplace": "lazada-supermarket",
+    "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/supermarket//_____tmd_____/punish?x5secdata=xf7dcBEq_LGMECvIpbexa94UC9eDSBgr8QLWYe5O6e-zWod3xdNjgccwsWKytVy6uiN1_rbJ4uhg65OSRVGv5OkePLE6bamqG3TlY6EW15wNvnVZQhY2R-D83618QJJLu3Pv_QZgHyNpSG9pPo5oyZDsqsWUcjQvQ_CH2XRzOPlT7k7Of2-_BV7laTIWd231O3twNPeQj-Ey8Cb0EtG7vuJesjI0-UBd2JwPfDRKOA6e-NepkSsb721AFRvBq81SGRfEcZA7dFvvmMEAVVtUA3T7xWyI_weni5GoiPEXfvvoP4gjBajbwjsNenUNrYSEaYp9X7Vxbh6VlnQRZDdWyR6EBgngI6ndxPUK0Eka05m7jrqG2SrwVnQY5IQ81msTXdyWEG7V8wwJE6ISkNqk6anfQkd1tG0_J96CFmeWbaepO1HsJ_XY9wgkLAk-3bnDH8yklXrhLlmDVIe20aCJnd5abxPAoWUGoUBuFBCZUuPuYrpSbDOERKiwCixIckOjUSzQLsA_g5TFAIMIfipEtGc1dyLwm3IYz699-kX64yb-9ZdBteNGujXdh2pAcsZ1NBCL_yp2A3nl5PCdic465UaQ7AzbtaJwPPfFb_LY-jCXM225mJCLKuPFAtCNrCCLyNzIQVJ9gDdOEtRGgpAxniJw__bx__www.lazada.com.ph%2ftag%2fsupermarket%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "lazada-tshirt": {
+    "marketplace": "lazada-tshirt",
+    "listingUrl": "https://www.lazada.com.ph/tag/tshirt/?q=tshirt&catalog_redirect_tag=true",
+    "products": [],
+    "blockers": {
+      "url": "https://www.lazada.com.ph//tag/tshirt//_____tmd_____/punish?x5secdata=xfFyD8RXtAFYeeWhQbIh1Ny1HGjBeyXxunqugHLiMiIHVnZs4jZqscyMY-W3cSqsP7VpIZjybqQ24u_KxEw2r35mQd6wboo8fwI7RiX0MS4DZZyFJfLiWdw8NIq8yh55AaDrlkrUH0yluDM-9dN2lR6th9bhO1FPrZFK4HwbOhTSCeuTLIPGgxcdZXoh2pPqGDL18GWxx5_lJ6zFviFlnEc0ujq33euLbw53O3chPYnYT_ZyK2CycuDb7jYfJtY1QAhzM7-h-zkwVAF3kGIjUIc_f6WCbiamSQxWqdTXAft7Ou9STtlwqhhdUSYFebfwZ0bPkTg9dx41xPuvZO4B3fNGAncagVtHim8Khu4IaDhHzYn_Cz53f-tp9ipttrjKz4MEzNqtROwp1y1nlipVNV7gjBN8QOlNPBLtIoAG9x8gGZJLSZNyn1QH04GawcrUh_-Jga9ev-PCojR6QZRoLgPMOH3B37tFc8f_321uyxFEPK1rSAV18TmRf1Moi28d0UK3ZArV8tO7DTam3VH-0X0RfoAR2mDupSJp2cKrvaa9KNnjZcPyOTk7lSm9fTbrLqjSvKtzv1OLCNp7uFM1BPkXJYF1O5Abyq_loC-lXrPaV3yZbcENtnCcW1n9ZPvl_asrKZ1eJkn0UIhODjiZ-K8Q__bx__www.lazada.com.ph%2ftag%2ftshirt%2f&x5step=1",
+      "title": "",
+      "flags": [
+        "captcha_or_punish"
+      ],
+      "bodySnippet": "Click to feedback >"
+    }
+  },
+  "allegro-tshirt": {
+    "marketplace": "allegro-tshirt",
+    "listingUrl": "https://allegro.pl/listing?string=tshirt",
+    "products": [],
+    "blockers": {
+      "url": "https://allegro.pl/listing?string=tshirt",
+      "title": "allegro.pl",
+      "flags": [],
+      "bodySnippet": ""
+    }
+  }
+}
