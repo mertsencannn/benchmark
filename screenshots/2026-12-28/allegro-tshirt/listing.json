@@ -1,0 +1,11 @@
+{
+  "marketplace": "allegro-tshirt",
+  "listingUrl": "https://allegro.pl/listing?string=tshirt",
+  "products": [],
+  "blockers": {
+    "url": "https://allegro.pl/listing?string=tshirt",
+    "title": "allegro.pl",
+    "flags": ["bot_wall"],
+    "bodySnippet": "Zostałeś zablokowany. (PL hard-block page; request ID b5a793cd-1327-6ddf-4877-936473e55f95 — see listing.png)"
+  }
+}
