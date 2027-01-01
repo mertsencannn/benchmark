@@ -1,0 +1,13 @@
+{
+  "marketplace": "lazada-supermarket",
+  "listingUrl": "https://www.lazada.com.ph/tag/supermarket/?spm=a2o4l.homepage.search.d_go&q=supermarket&catalog_redirect_tag=true",
+  "products": [],
+  "blockers": {
+    "url": "https://www.lazada.com.ph//tag/supermarket//_____tmd_____/punish?x5secdata=xf1B9FqNgU3RFlxse1Cl9BsLqYAQuuxokUjFINQTecXcx_9u33SSPKA-SPVH0PvMoX0L9fc1bwWtIPFUXQgnNosJMe5cmztaya7DpDdh2_qqwm1kQnupBUghMhpfLWDuVdZwfyTl2YINvq5-9Cme7pVXIQ1rnvzLKrptbjnxG8vj6ug1BFg2yChyieSjevVrekM0VcAkeRtsOsVGMy0s1vEH-hmGbpAoHpBQOFJHxssWiKW4TZECxqf08nuwTttVkE6JUqc2AKWsfZge2fqqcu_nAY7uqYLYA7r7r2txicQpcQ0ZX-qu8RKqkszStaq1cldrEYnITdr0GJRGbwai_6-FLzYqWKhpcVFFGaCGjg8v7x0D2YiIrGh3VvHWLRMt87bT7E6P2g4h7ZyoH_ErwIKTX66S4ORKHXJPG2z-3vz5fSRX5QmOLmFH-i4C_aYkmVpn2UGyQWjyn7JvpPIjbPTcU4tryS0TxALFrv8OWF_XfpYCJXR_02YGC5c65AKo03fPQjS5tc71gSc3OIdvYZBa9ihQcNQjW1bMsdqZweMq3U298IHje6m2Wrk6S8yshVFqhtoMz8vFYN30PZFW4RUXwnLqP61UWk0LqvZxXHKWCtyD4C5YxtKJS_Mexyq542ZCrbIXHG8bgOp004b0Jo8w__bx__www.lazada.com.ph%2ftag%2fsupermarket%2f&x5step=1",
+    "title": "",
+    "flags": [
+      "captcha_or_punish"
+    ],
+    "bodySnippet": "Click to feedback >"
+  }
+}
